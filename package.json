@@ -1,0 +1,51 @@
+{
+  "name": "vibe-research",
+  "version": "1.0.0",
+  "description": "Comprehensive Deep Research Tool with SearXNG integration and web scraping capabilities",
+  "main": "dist/cli.js",
+  "bin": {
+    "vibe-research": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/cli.ts",
+    "start": "node dist/cli.js",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "research": "ts-node src/cli.ts research",
+    "interactive": "ts-node src/cli.ts interactive",
+    "batch": "ts-node src/cli.ts batch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://<secret_hidden>@github.com/kWeglinski/vibe-research.git"
+  },
+  "keywords": [
+    "research",
+    "searxng",
+    "web-scraping",
+    "search",
+    "ai-tools"
+  ],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/kWeglinski/vibe-research/issues"
+  },
+  "homepage": "https://github.com/kWeglinski/vibe-research#readme",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0",
+    "commander": "^11.0.0",
+    "fp-ts": "^2.16.10",
+    "jsdom": "^23.0.0",
+    "lodash": "^4.17.21"
+  },
+  "devDependencies": {
+    "@types/commander": "^2.12.5",
+    "@types/jsdom": "^21.1.6",
+    "@types/lodash": "^4.14.0",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.2.0"
+  }
+}
