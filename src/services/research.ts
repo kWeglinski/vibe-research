@@ -79,7 +79,7 @@ export class DeepResearchTool {
     };
   }
 
-  private async performSearch(query: ResearchQuery): Promise<SearchResult[]> {
+  public async performSearch(query: ResearchQuery): Promise<SearchResult[]> {
     const result = await this.searxngService.search(query);
     
     if (result.success) {

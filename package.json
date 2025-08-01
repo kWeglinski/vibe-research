@@ -13,7 +13,10 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "research": "ts-node src/cli.ts research",
     "interactive": "ts-node src/cli.ts interactive",
-    "batch": "ts-node src/cli.ts batch"
+    "batch": "ts-node src/cli.ts batch",
+    "api:dev": "ts-node src/server.ts",
+    "api:start": "node dist/server.js",
+    "api:build": "tsc && cp src/server.ts dist/"
   },
   "repository": {
     "type": "git",
@@ -36,14 +39,21 @@
     "axios": "^1.6.0",
     "cheerio": "^1.0.0",
     "commander": "^11.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
     "fp-ts": "^2.16.10",
+    "helmet": "^8.1.0",
     "jsdom": "^23.0.0",
-    "lodash": "^4.17.21"
+    "lodash": "^4.17.21",
+    "morgan": "^1.10.1"
   },
   "devDependencies": {
     "@types/commander": "^2.12.5",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
     "@types/jsdom": "^21.1.6",
     "@types/lodash": "^4.14.0",
+    "@types/morgan": "^1.9.10",
     "@types/node": "^20.0.0",
     "ts-node": "^10.9.0",
     "typescript": "^5.2.0"

@@ -1,5 +1,5 @@
 import { ContextManager } from '../utils/context';
-import { ResearchQuery, ResearchSession, ResearchConfig } from '../types';
+import { ResearchQuery, SearchResult, ResearchSession, ResearchConfig } from '../types';
 export declare class DeepResearchTool {
     private searxngService;
     private scraper;
@@ -12,7 +12,7 @@ export declare class DeepResearchTool {
         error?: Error;
     }>;
     private performResearch;
-    private performSearch;
+    performSearch(query: ResearchQuery): Promise<SearchResult[]>;
     private prioritizeResults;
     private selectUrlsForScraping;
     private scrapeContent;
